@@ -1,0 +1,94 @@
+{
+ "latest_fy": 2025,
+ "n_firms": 51,
+ "aggregate_revenue_bn": 2625.8,
+ "internal_revenue_eliminated_bn": 250.0,
+ "external_revenue_bn": 2375.8,
+ "internal_share_pct": 9.5,
+ "op_margin": 0.244,
+ "net_margin": 0.214,
+ "capex_rev": 0.166,
+ "fcf_rev": 0.158,
+ "funding_gap_bn": -415.5,
+ "aggregate_assets_bn": 4313.7,
+ "aggregate_equity_bn": 2187.3,
+ "net_cash_bn": -144.2,
+ "debt_equity": 0.24,
+ "sbc_bn": 125.4,
+ "buyback_bn": 191.1,
+ "internal_transfer_edges_bn": 309.9,
+ "aggregate_mcap_bn": 18891.9,
+ "pe_aggregate": 33.7,
+ "p_fcf_aggregate": 45.5,
+ "p_s_aggregate": 7.2,
+ "scenarios": {
+  "revenue_0%": {
+   "revenue_bn": 2625.8,
+   "op_bn": 641.5
+  },
+  "revenue_-10%": {
+   "revenue_bn": 2363.2,
+   "op_bn": 577.3
+  },
+  "revenue_-20%": {
+   "revenue_bn": 2100.7,
+   "op_bn": 513.2
+  }
+ },
+ "layer_2025": [
+  {
+   "layer": "云/超大规模",
+   "revenue": 1458883000000,
+   "net": 324115000000.0,
+   "capex": 309032000000.0,
+   "ocf": 461210000000,
+   "op_margin": 0.2,
+   "share_rev": 0.6
+  },
+  {
+   "layer": "半导体/芯片",
+   "revenue": 280912715000,
+   "net": 85215581000.0,
+   "capex": 21720041000.0,
+   "ocf": 119685489000,
+   "op_margin": 0.3,
+   "share_rev": 0.1
+  },
+  {
+   "layer": "应用/终端",
+   "revenue": 365790541000,
+   "net": 78744195000.0,
+   "capex": 79410318000.0,
+   "ocf": 149307503000,
+   "op_margin": 0.2,
+   "share_rev": 0.1
+  },
+  {
+   "layer": "电力/数据中心基建",
+   "revenue": 152596389000,
+   "net": 15920967000.0,
+   "capex": 12817154000.0,
+   "ocf": 26319106000,
+   "op_margin": 0.1,
+   "share_rev": 0.1
+  },
+  {
+   "layer": "设备/服务器/网络",
+   "revenue": 176003395000,
+   "net": 26837914000.0,
+   "capex": 9610159000.0,
+   "ocf": 38078391000,
+   "op_margin": 0.2,
+   "share_rev": 0.1
+  },
+  {
+   "layer": "软件/平台",
+   "revenue": 191636013000,
+   "net": 30170286000.0,
+   "capex": 3406304000.0,
+   "ocf": 56943673000,
+   "op_margin": 0.2,
+   "share_rev": 0.1
+  }
+ ]
+}

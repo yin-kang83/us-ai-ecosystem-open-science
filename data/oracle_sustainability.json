@@ -1,0 +1,51 @@
+{
+ "fy": 2026,
+ "revenue_bn": 67.4,
+ "op_margin": 0.306,
+ "ocf_bn": 32.0,
+ "capex_bn": 55.7,
+ "fcf_bn": -23.7,
+ "capex_rev": 0.826,
+ "maintenance_capex_assumed_bn": 5.4,
+ "core_fcf_bn": 26.6,
+ "growth_capex_bn": 50.3,
+ "liabilities_bn": 218.7,
+ "equity_bn": 42.5,
+ "liab_assets": 0.836,
+ "cash_bn": 31.3,
+ "interest_coverage": 4.5,
+ "rpo_bn": 638.0,
+ "rpo_rev": 9.47,
+ "dividends_bn": 5.79,
+ "buyback_bn": 0.1,
+ "shareholder_return_bn": 5.88,
+ "revenue_cagr_2018_2026": 0.069,
+ "scores": {
+  "经营可持续（需求/客户）": {
+   "score": 3.5,
+   "reason": "RPO 638B、软件/支持现金流稳定；但 OpenAI 集中度≈47%"
+  },
+  "财务可持续（FCF/负债）": {
+   "score": 2.0,
+   "reason": "FCF -23.7B、capex/OCF 1.74、分红 5.8B>FCF，靠债务"
+  },
+  "资本结构可持续": {
+   "score": 2.5,
+   "reason": "负债/资产 83.5%、利息覆盖 4.5x、权益缓冲薄"
+  },
+  "竞争可持续": {
+   "score": 3.0,
+   "reason": "数据库/主权云有壁垒，但 OCI 规模落后 AWS/Azure/GCP"
+  },
+  "战略可持续（AI 押注）": {
+   "score": 2.0,
+   "reason": "Stargate/OpenAI 成败决定 capex 是否沉没"
+  },
+  "估值可持续": {
+   "score": 1.5,
+   "reason": "-70% 回撤、62% 波动率、PE 17x，市场按困境定价"
+  }
+ },
+ "overall_score": 2.42,
+ "verdict": "中低（经营可维持、财务与战略不可持续；capex 纪律决定能否修复）"
+}

@@ -1,0 +1,73 @@
+{
+ "n_events": 1126,
+ "by_kind": {
+  "bankruptcy": {
+   "lag1": {
+    "n": 351,
+    "k": 180,
+    "hit_rate": 0.513,
+    "p_vs_base": 0.0
+   },
+   "lag2": {
+    "n": 351,
+    "k": 220,
+    "hit_rate": 0.627,
+    "p_vs_base": 0.0
+   }
+  },
+  "default": {
+   "lag1": {
+    "n": 378,
+    "k": 193,
+    "hit_rate": 0.511,
+    "p_vs_base": 0.0
+   },
+   "lag2": {
+    "n": 378,
+    "k": 206,
+    "hit_rate": 0.545,
+    "p_vs_base": 0.0
+   }
+  },
+  "delisting": {
+   "lag1": {
+    "n": 397,
+    "k": 139,
+    "hit_rate": 0.35,
+    "p_vs_base": 0.0
+   },
+   "lag2": {
+    "n": 397,
+    "k": 169,
+    "hit_rate": 0.426,
+    "p_vs_base": 0.0
+   }
+  }
+ },
+ "out_of_sample": {
+  "bankruptcy_train_2015_2020": {
+   "n": 201,
+   "hit_rate": 0.478
+  },
+  "bankruptcy_test_2021_2026": {
+   "n": 150,
+   "hit_rate": 0.56
+  },
+  "default_train_2015_2020": {
+   "n": 222,
+   "hit_rate": 0.459
+  },
+  "default_test_2021_2026": {
+   "n": 156,
+   "hit_rate": 0.583
+  },
+  "delisting_train_2015_2020": {
+   "n": 164,
+   "hit_rate": 0.293
+  },
+  "delisting_test_2021_2026": {
+   "n": 233,
+   "hit_rate": 0.391
+  }
+ }
+}

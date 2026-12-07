@@ -1,0 +1,41 @@
+﻿event,date,sign,ticker,dep,"CAR[-1,+1]","CAR[-3,+3]"
+Oracle-OpenAI_3000亿合同(2025-09-10),2025-09-10,positive,ORCL,0.45,25.38,27.29
+Oracle-OpenAI_3000亿合同(2025-09-10),2025-09-10,positive,AMD,0.25,-4.91,-12.18
+Oracle-OpenAI_3000亿合同(2025-09-10),2025-09-10,positive,AVGO,0.1,-2.31,7.77
+Oracle-OpenAI_3000亿合同(2025-09-10),2025-09-10,positive,NVDA,0.1,-1.67,-7.1
+Oracle-OpenAI_3000亿合同(2025-09-10),2025-09-10,positive,MSFT,0.08,-3.0,-4.1
+Oracle-OpenAI_3000亿合同(2025-09-10),2025-09-10,positive,AMZN,0.06,-6.97,-8.32
+Oracle-OpenAI_3000亿合同(2025-09-10),2025-09-10,positive,GOOGL,0.05,-0.97,2.5
+Oracle-OpenAI_3000亿合同(2025-09-10),2025-09-10,positive,META,0.0,-5.56,-5.88
+S&P下调Oracle评级(2026-07-10),2026-07-10,negative,ORCL,0.45,-6.59,-10.35
+S&P下调Oracle评级(2026-07-10),2026-07-10,negative,AMD,0.25,0.16,-13.87
+S&P下调Oracle评级(2026-07-10),2026-07-10,negative,AVGO,0.1,-1.92,2.09
+S&P下调Oracle评级(2026-07-10),2026-07-10,negative,NVDA,0.1,-0.81,5.75
+S&P下调Oracle评级(2026-07-10),2026-07-10,negative,MSFT,0.08,2.37,2.42
+S&P下调Oracle评级(2026-07-10),2026-07-10,negative,AMZN,0.06,1.16,2.69
+S&P下调Oracle评级(2026-07-10),2026-07-10,negative,GOOGL,0.05,-3.16,-0.67
+S&P下调Oracle评级(2026-07-10),2026-07-10,negative,META,0.0,8.8,11.95
+CoreWeave信用冲击(2026-10-14),2026-10-14,negative,ORCL,0.45,2.83,3.95
+CoreWeave信用冲击(2026-10-14),2026-10-14,negative,AMD,0.25,-2.68,-10.69
+CoreWeave信用冲击(2026-10-14),2026-10-14,negative,AVGO,0.1,-0.06,-2.19
+CoreWeave信用冲击(2026-10-14),2026-10-14,negative,NVDA,0.1,-2.13,-2.9
+CoreWeave信用冲击(2026-10-14),2026-10-14,negative,MSFT,0.08,0.81,3.62
+CoreWeave信用冲击(2026-10-14),2026-10-14,negative,AMZN,0.06,0.01,6.54
+CoreWeave信用冲击(2026-10-14),2026-10-14,negative,GOOGL,0.05,0.52,1.39
+CoreWeave信用冲击(2026-10-14),2026-10-14,negative,META,0.0,0.69,0.28
+Anthropic IPO定价(2026-11-19),2026-11-19,positive,ORCL,0.45,4.71,3.77
+Anthropic IPO定价(2026-11-19),2026-11-19,positive,AMD,0.25,1.27,-9.74
+Anthropic IPO定价(2026-11-19),2026-11-19,positive,AVGO,0.1,0.9,-2.32
+Anthropic IPO定价(2026-11-19),2026-11-19,positive,NVDA,0.1,-11.53,8.73
+Anthropic IPO定价(2026-11-19),2026-11-19,positive,MSFT,0.08,1.64,-1.51
+Anthropic IPO定价(2026-11-19),2026-11-19,positive,AMZN,0.06,3.72,1.42
+Anthropic IPO定价(2026-11-19),2026-11-19,positive,GOOGL,0.05,1.97,1.92
+Anthropic IPO定价(2026-11-19),2026-11-19,positive,META,0.0,-2.67,-2.28
+OpenAI增长放缓新闻(2026-12-04),2026-12-04,negative,ORCL,0.45,-1.15,-5.01
+OpenAI增长放缓新闻(2026-12-04),2026-12-04,negative,AMD,0.25,7.74,12.11
+OpenAI增长放缓新闻(2026-12-04),2026-12-04,negative,AVGO,0.1,-0.98,2.77
+OpenAI增长放缓新闻(2026-12-04),2026-12-04,negative,NVDA,0.1,-4.22,-5.26
+OpenAI增长放缓新闻(2026-12-04),2026-12-04,negative,MSFT,0.08,-3.01,-6.24
+OpenAI增长放缓新闻(2026-12-04),2026-12-04,negative,AMZN,0.06,0.34,0.79
+OpenAI增长放缓新闻(2026-12-04),2026-12-04,negative,GOOGL,0.05,1.3,-0.23
+OpenAI增长放缓新闻(2026-12-04),2026-12-04,negative,META,0.0,-0.02,1.08

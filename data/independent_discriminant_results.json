@@ -1,0 +1,56 @@
+{
+ "all": {
+  "n": 1371,
+  "pos": 993,
+  "neg": 378,
+  "sig_rate_pos": 0.466,
+  "sig_rate_neg": 0.14,
+  "auc": 0.663,
+  "pr_auc": 0.805,
+  "confusion": {
+   "tp": 463,
+   "fp": 53,
+   "fn": 530,
+   "tn": 325
+  },
+  "precision": 0.897,
+  "recall": 0.466
+ },
+ "train_2016_2020": {
+  "n": 535,
+  "pos": 454,
+  "neg": 81,
+  "sig_rate_pos": 0.434,
+  "sig_rate_neg": 0.173,
+  "auc": 0.631,
+  "pr_auc": 0.886,
+  "confusion": {
+   "tp": 197,
+   "fp": 14,
+   "fn": 257,
+   "tn": 67
+  },
+  "precision": 0.934,
+  "recall": 0.434
+ },
+ "test_2021_2026": {
+  "n": 836,
+  "pos": 539,
+  "neg": 297,
+  "sig_rate_pos": 0.494,
+  "sig_rate_neg": 0.131,
+  "auc": 0.681,
+  "pr_auc": 0.757,
+  "confusion": {
+   "tp": 266,
+   "fp": 39,
+   "fn": 273,
+   "tn": 258
+  },
+  "precision": 0.872,
+  "recall": 0.494
+ },
+ "base_rate_neg_train": 0.173,
+ "base_rate_neg_test": 0.131,
+ "note": "正样本=8-K独立事件（破产/违约/退市，事件前1年信号）；负样本=55家AI链公司年度（无8-K事件）；AUC为单变量二值信号；负样本非全市场，判别力为指示性"
+}

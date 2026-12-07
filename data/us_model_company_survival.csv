@@ -1,0 +1,11 @@
+company,type,score,revenue_bn,burn_bn,funding_bn,valuation_bn,note,revenue_q3_bn,op_loss_q3_bn,ocf_q3_bn,cash_post_ipo_bn,commitments_bn,arr_bn,burn_2026_bn,funding_raised_bn,funding_target_bn,funding_total_bn
+Google (Gemini),母公司支持,5.0,,,,,搜索/广告/云现金流+TPU,,,,,,,,,,
+Microsoft (OpenAI伙伴),母公司支持,5.0,,,,,Azure+企业软件,,,,,,,,,,
+Amazon (Nova/Anthropic伙伴),母公司支持,4.8,,,,,AWS+投资组合,,,,,,,,,,
+Meta (Llama),母公司支持,4.5,,,,,广告现金流/开源,,,,,,,,,,
+Anthropic,纯模型层(上市),4.0,,,,,企业/编程+IPO现金,17.0,0.567,2.6,230.0,895.4,,,,,
+Cohere,企业/Sovereign,3.0,,,5.0,26.0,企业私有化部署/2029盈利目标,,,,,,0.24,,,,
+OpenAI,纯模型层,2.5,,,,1250.0,融资缺口/IPO推迟2027,10.0,13.5,,,,,45.0,11.0,20.0,
+Mistral,欧洲开源,2.5,0.4,,,24.0,61x PS/主权AI,,,,,,,,,,6.7
+Perplexity,应用/模型,2.5,,,,,ARR 10亿(待核验)/竞争,,,,,,1.0,,,,
+xAI,纯模型层,2.0,,,,,财务不透明/烧钱/招聘冻结(待核验),,,,,,,,,,

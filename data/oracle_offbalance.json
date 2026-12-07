@@ -1,0 +1,23 @@
+{
+ "source": "Oracle FY2026 Form 10-K (SEC EDGAR, filed 2026-06-22), Notes 6/9 & MD&A Contractual Obligations",
+ "leases_not_commenced_bn": 260,
+ "unconditional_purchase_obligations_bn": 13.309,
+ "subsequent_purchase_commitments_bn": 19.0,
+ "unrecognized_tax_benefits_bn": 13.2,
+ "lessor_guarantee_bn": 3.3,
+ "operating_lease_liabilities_bn": 30.19,
+ "finance_lease_liabilities_bn": 7.701,
+ "notes_payable_bn": 129.541,
+ "mandatory_convertible_preferred_bn": 4.954,
+ "rpo_bn": 638,
+ "total_liabilities_bn": 218.703,
+ "equity_bn": 43.056,
+ "ocf_bn": 31.977,
+ "capex_bn": 55.663,
+ "fcf_bn": -23.686,
+ "offbs_total_bn": 308.809,
+ "adjusted_obligations_bn": 476.241,
+ "adjusted_over_equity": 11.1,
+ "adjusted_over_ocf": 14.9,
+ "adjusted_method": "调整后总义务=债务(notes payable)+经营租赁负债+融资租赁负债+表外义务(未开始租赁+采购义务+新增采购+担保+未确认税项)，不含其他经营性负债"
+}

@@ -1,0 +1,9 @@
+﻿pair,type,a,b,a_dep,b_dep,equity_link,circular,note,twin_index,asymmetry
+Oracle-OpenAI,对称双生,甲骨文,OpenAI,0.45,0.3,0.0,0.0,"Oracle RPO 6,640 亿中 OpenAI 约 45%；OpenAI 算力依赖 Oracle/Stargate",6.8,0.15
+Microsoft-OpenAI,不对称双生,微软,OpenAI,0.08,0.4,1.0,0.5,"微软投资 130 亿+Azure 2,500 亿合同；微软体量大、依赖低",5.0,0.32
+Amazon-Anthropic,不对称双生,亚马逊,Anthropic,0.06,0.35,1.0,0.5,"亚马逊投资 130 亿+AWS 1,100 亿承诺；Anthropic 已上市、依赖下降",4.4,0.29
+Google-Anthropic,竞合双生,谷歌,Anthropic,0.05,0.3,1.0,0.3,"谷歌投资+1,145 亿算力承诺；Gemini 与 Claude 直接竞争",3.7,0.25
+Nvidia-OpenAI,循环双生,英伟达,OpenAI,0.1,0.35,1.0,1.0,"英伟达投资最高 1,000 亿；OpenAI 采购 GPU（投资→采购循环）",5.8,0.25
+AMD-OpenAI,循环双生,AMD,OpenAI,0.25,0.15,0.5,1.0,6GW/900 亿合作+认股权证；AMD 收入依赖度高,5.5,0.1
+Broadcom-Anthropic,不对称双生,博通,Anthropic,0.1,0.2,0.3,0.5,博通租赁 161 亿+可转债额度 420 亿,3.6,0.1
+CoreWeave-OpenAI,对称双生,CoreWeave,OpenAI,0.6,0.1,0.0,0.5,OpenAI 合同 224 亿；CoreWeave 高度依赖单一客户,5.2,0.5

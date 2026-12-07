@@ -1,0 +1,57 @@
+{
+ "source": "Anthropic 424B4 (final prospectus, filed 2026-11-19, SEC EDGAR CIK 2130357)",
+ "ipo_price_usd": 83.0,
+ "primary_shares": 956351354,
+ "secondary_shares": 23648646,
+ "gross_proceeds_primary_bn": 79.38,
+ "gross_proceeds_secondary_bn": 1.96,
+ "revenue_9m2026_bn": 33.2,
+ "consumption_revenue_pct_9m2026": 0.79,
+ "subscription_revenue_pct_9m2026": 0.21,
+ "subscription_revenue_9m2026_bn": 6.9,
+ "consumption_revenue_9m2026_bn": 26.3,
+ "csp_marketplace_pct": [
+  {
+   "year": "2023",
+   "pct": 0.11
+  },
+  {
+   "year": "2024",
+   "pct": 0.32
+  },
+  {
+   "year": "2025",
+   "pct": 0.47
+  },
+  {
+   "period": "9M2026",
+   "pct": 0.44
+  }
+ ],
+ "customers_100k_plus": 11900,
+ "customers_1m_plus": 1900,
+ "customers_10m_plus": 250,
+ "net_revenue_retention_pct": 9.0,
+ "rpo_bn": 13.8,
+ "rpo_next12m_pct": 0.75,
+ "class_f_voting_pct": 0.501,
+ "ltbt_board_majority": true,
+ "note": "L1 facts extracted from 424B4; founder-specific secondary sale amounts not individually extracted (total secondary 23,648,646 shares)",
+ "q3_2026_revenue_bn": 17.0,
+ "founder_shares_offered_each": 3378378,
+ "founder_offer_value_each_at_ipo_bn": 0.28,
+ "tender_offers": [
+  {
+   "date": "2026-04",
+   "shares": 179883540,
+   "price": 25.9136,
+   "total_bn": 4.66
+  },
+  {
+   "date": "2025-06",
+   "shares": 27942000,
+   "price": 5.61,
+   "total_bn": 0.157
+  }
+ ]
+}
