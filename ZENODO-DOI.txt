@@ -1,2 +1,5 @@
-DOI: 10.5281/zenodo.24910098
-URL: https://zenodo.org/records/24910098
+English working paper: 10.5281/zenodo.24910098
+https://zenodo.org/records/24910098
+
+Chinese public edition v2.2: 10.5281/zenodo.24910712
+https://zenodo.org/records/24910712

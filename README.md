@@ -40,3 +40,12 @@ Not investment advice, not a credit rating. Independent research; no funding, no
   url     = {https://doi.org/10.5281/zenodo.24910098}
 }
 ```
+
+
+## Chinese public edition (v2.2)
+- DOI: [10.5281/zenodo.24910712](https://doi.org/10.5281/zenodo.24910712)
+- Files: `public-edition/US-AI-ecosystem-public-edition-v2.2-zh.md` / `.docx`
+- This is the Chinese public edition (v2.2) approved through the independent review gate; the English working paper is the version above.
+
+## Corrections and responses (30 days)
+We welcome factual corrections. Please open an issue in this repository (GitHub Issues; Gitee Issues mirror) with the specific claim and public source. We will verify and, where warranted, correct within **30 days** and record the change in the repository history.
