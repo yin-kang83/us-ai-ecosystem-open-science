@@ -48,4 +48,6 @@ Not investment advice, not a credit rating. Independent research; no funding, no
 - This is the Chinese public edition (v2.3) approved through the independent review gate; the English working paper is the version above.
 
 ## Corrections and responses (30 days)
+
+**Open window:** 2026-12-07 to 2027-01-06 — see the pinned call-for-corrections issue in this repository (GitHub Issues; Gitee Issues mirror).
 We welcome factual corrections. Please open an issue in this repository (GitHub Issues; Gitee Issues mirror) with the specific claim and public source. We will verify and, where warranted, correct within **30 days** and record the change in the repository history.
