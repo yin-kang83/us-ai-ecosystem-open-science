@@ -1,6 +1,6 @@
 # Financial Distress, Value Transfer, and the Twin Structure of the U.S. AI Ecosystem
 
-**Paper DOI: [10.5281/zenodo.24910098](https://doi.org/10.5281/zenodo.24910098)** · Reproducibility repository (public subset).
+**Paper DOI: [10.5281/zenodo.24912070](https://doi.org/10.5281/zenodo.24912070)** · Reproducibility repository (public subset).
 
 - GitHub: https://github.com/yin-kang83/us-ai-ecosystem-open-science
 - Gitee mirror: https://gitee.com/yin-kang83/us-ai-ecosystem-open-science
@@ -36,16 +36,16 @@ Not investment advice, not a credit rating. Independent research; no funding, no
   author  = {Yin, Kang},
   year    = {2026},
   version = {1.3},
-  doi     = {10.5281/zenodo.24910098},
-  url     = {https://doi.org/10.5281/zenodo.24910098}
+  doi     = {10.5281/zenodo.24912070},
+  url     = {https://doi.org/10.5281/zenodo.24912070}
 }
 ```
 
 
-## Chinese public edition (v2.2)
-- DOI: [10.5281/zenodo.24910712](https://doi.org/10.5281/zenodo.24910712)
-- Files: `public-edition/US-AI-ecosystem-public-edition-v2.2-zh.md` / `.docx`
-- This is the Chinese public edition (v2.2) approved through the independent review gate; the English working paper is the version above.
+## Chinese public edition (v2.3)
+- DOI: [10.5281/zenodo.24912073](https://doi.org/10.5281/zenodo.24912073)
+- Files: `public-edition/US-AI-ecosystem-public-edition-v2.3-zh.md` / `.docx`
+- This is the Chinese public edition (v2.3) approved through the independent review gate; the English working paper is the version above.
 
 ## Corrections and responses (30 days)
 We welcome factual corrections. Please open an issue in this repository (GitHub Issues; Gitee Issues mirror) with the specific claim and public source. We will verify and, where warranted, correct within **30 days** and record the change in the repository history.
