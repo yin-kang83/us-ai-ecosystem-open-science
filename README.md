@@ -2,6 +2,9 @@
 
 **Paper DOI: [10.5281/zenodo.24910098](https://doi.org/10.5281/zenodo.24910098)** · Reproducibility repository (public subset).
 
+- GitHub: https://github.com/yin-kang83/us-ai-ecosystem-open-science
+- Gitee mirror: https://gitee.com/yin-kang83/us-ai-ecosystem-open-science
+
 > This repository is the clean public reproducibility subset. The full private research workspace (internal reports, drafts, licensed market data) is kept in a private repository and is not part of this public record.
 
 Open-science release (2026-12-07) of the working paper and replication materials.
