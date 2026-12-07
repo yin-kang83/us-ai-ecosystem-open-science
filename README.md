@@ -42,10 +42,10 @@ Not investment advice, not a credit rating. Independent research; no funding, no
 ```
 
 
-## Chinese public edition (v3.0)
-- DOI: [10.5281/zenodo.24913946](https://doi.org/10.5281/zenodo.24913946)
-- Files: `public-edition/US-AI-ecosystem-public-edition-v3.0-zh.md` / `.docx`
-- This is the Chinese public edition (v3.0) approved through the independent review gate; the English working paper is the version above.
+## Chinese public edition (v3.1)
+- DOI: [10.5281/zenodo.24915859](https://doi.org/10.5281/zenodo.24915859)
+- Files: `public-edition/US-AI-ecosystem-public-edition-v3.1-zh.md` / `.docx`
+- This is the Chinese public edition (v3.1) approved through the independent review gate; the English working paper is the version above.
 
 ## Corrections and responses (30 days)
 
