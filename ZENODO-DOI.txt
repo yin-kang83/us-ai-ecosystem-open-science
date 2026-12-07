@@ -1,5 +1,5 @@
-English working paper v1.7: 10.5281/zenodo.24912613
-https://zenodo.org/records/24912613
+English working paper v1.8: 10.5281/zenodo.24912720
+https://zenodo.org/records/24912720
 
-Chinese public edition v2.6: 10.5281/zenodo.24912624
-https://zenodo.org/records/24912624
+Chinese public edition v2.7: 10.5281/zenodo.24912730
+https://zenodo.org/records/24912730
